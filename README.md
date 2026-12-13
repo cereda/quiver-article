@@ -232,7 +232,42 @@ Two remarks are worth repeating here:
   holes, which the formalisation exposes and closes; the paper records them,
   in the section on the cycle guard and in the section on the formalisation.
 
+## Citing
+
+The paper is a preprint, deposited on Zenodo:
+
+```bibtex
+@misc{cereda2026quiver,
+  author    = {Cereda, Paulo Roberto Massa},
+  title     = {Quiver: a term-rewriting language for adaptive automata},
+  month     = dec,
+  year      = 2026,
+  version   = {v1},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25138881},
+  url       = {https://doi.org/10.5281/zenodo.25138881},
+}
+```
+
+Every part of the project has a DOI of its own:
+
+| Work | Where it is |
+|---|---|
+| The paper (preprint) | [10.5281/zenodo.25138881](https://doi.org/10.5281/zenodo.25138881) |
+| The reference implementation | [the release `v3.0.2`](https://github.com/cereda/quiver/releases/tag/v3.0.2) |
+| The formalisation | [the release `v0.1.0`](https://github.com/cereda/quiver-lean/releases/tag/v0.1.0) |
+| The Rust implementation | [the release `v3.0.2`](https://github.com/cereda/ruiver/releases/tag/v3.0.2) |
+
+The Rust implementation is an independent implementation of the language; the
+paper does not discuss it.
+
+The metadata of the citation is in [`CITATION.cff`](CITATION.cff), which GitHub
+renders under "Cite this repository".
+
 ## Licence
 
-The paper is under the GNU General Public License, version 3 or later; the
-text of the licence is in the `LICENSE` file.
+The source of the paper is free software, under the GNU General Public License,
+version 3 or later; the text of the licence is in the `LICENSE` file.  The
+paper itself is deposited on Zenodo under the Creative Commons Attribution 4.0
+International licence.
+
