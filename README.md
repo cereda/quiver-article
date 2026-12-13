@@ -254,9 +254,9 @@ Every part of the project has a DOI of its own:
 | Work | Where it is |
 |---|---|
 | The paper (preprint) | [10.5281/zenodo.25138881](https://doi.org/10.5281/zenodo.25138881) |
-| The reference implementation | [the release `v3.0.2`](https://github.com/cereda/quiver/releases/tag/v3.0.2) |
-| The formalisation | [the release `v0.1.0`](https://github.com/cereda/quiver-lean/releases/tag/v0.1.0) |
-| The Rust implementation | [the release `v3.0.2`](https://github.com/cereda/ruiver/releases/tag/v3.0.2) |
+| The reference implementation | [10.5281/zenodo.25149560](https://doi.org/10.5281/zenodo.25149560), [release `v3.0.2`](https://github.com/cereda/quiver/releases/tag/v3.0.2) |
+| The formalisation | [10.5281/zenodo.25149728](https://doi.org/10.5281/zenodo.25149728), [release `v0.1.0`](https://github.com/cereda/quiver-lean/releases/tag/v0.1.0) |
+| The Rust implementation | [10.5281/zenodo.25149735](https://doi.org/10.5281/zenodo.25149735), [release `v3.0.2`](https://github.com/cereda/ruiver/releases/tag/v3.0.2) |
 
 The Rust implementation is an independent implementation of the language; the
 paper does not discuss it.
